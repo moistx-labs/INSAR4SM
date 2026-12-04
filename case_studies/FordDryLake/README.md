@@ -43,12 +43,16 @@ python case_studies/FordDryLake/build_report.py ISMN_5cm.stm
 
 ## References
 - Karamvasis, K., & Karathanassi, V. (2023). Soil moisture estimation from Sentinel-1 interferometric observations over arid regions. *Computers & Geosciences*, 178, 105410. https://doi.org/10.1016/j.cageo.2023.105410
-- Katsamas, G., Karamvasis, K., & Karathanassi, V. (2026). Toward Improved Soil Moisture Retrieval Using NISAR InSAR Closure Phase Measurements. *EARSeL Symposium, Athens*. [PDF](https://drive.google.com/file/d/1nKk2JU313nhIxNLPmR2ZAa3G-Cnvtlm3/view?usp=drive_link)
+- Katsamas, G., Karamvasis, K., & Karathanassi, V. (2026). Toward Improved Soil Moisture Retrieval Using NISAR InSAR Closure Phase Measurements. *45th EARSeL Symposium*, 29 September–2 October 2026, Athens. [Preprint](https://drive.google.com/file/d/1nKk2JU313nhIxNLPmR2ZAa3G-Cnvtlm3/view)
 
 ## Acknowledgements
 <a href="https://moistx.com/"><img src="../../figures/moistx_logo.png" width="160" alt="moistX"></a>
 
 The development of InSAR4SM is supported by [moistX](https://moistx.com/). The NISAR and Sentinel-1 geocoded-SLC workflow was contributed by Giorgos Katsamas ([@GiorgosKatsamas](https://github.com/GiorgosKatsamas)).
+
+<img src="../../figures/ntua_rslab_logo.jpg" width="230" alt="Remote Sensing Laboratory, National Technical University of Athens">
+
+The NISAR closure-phase work (Katsamas, Karamvasis & Karathanassi, 2026, see References) was carried out at the Remote Sensing Laboratory of the National Technical University of Athens (NTUA-RSLAB), in the framework of the [EO-PERSIST](https://eo-persist.eu/) project. EO-PERSIST has received funding from the European Union's Horizon 2020 research and innovation programme under grant agreement No. 101086386.
 
 **Data credits:**
 - **In situ:** International Soil Moisture Network (Dorigo et al., 2021), network SCAN (USDA NRCS).
