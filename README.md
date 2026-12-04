@@ -86,7 +86,7 @@ Algorithms implemented in the software are described in detail at our publicatio
 
 For the NISAR (L-band) work, please also cite:
 
-- Katsamas, G., Karamvasis, K., & Karathanassi, V. (2026). Toward Improved Soil Moisture Retrieval Using NISAR InSAR Closure Phase Measurements. EARSeL Symposium, Athens. [PDF](https://drive.google.com/file/d/1nKk2JU313nhIxNLPmR2ZAa3G-Cnvtlm3/view?usp=drive_link)
+- Katsamas, G., Karamvasis, K., & Karathanassi, V. (2026). Toward Improved Soil Moisture Retrieval Using NISAR InSAR Closure Phase Measurements. 45th EARSeL Symposium, 29 September–2 October 2026, Athens. [Preprint](https://drive.google.com/file/d/1nKk2JU313nhIxNLPmR2ZAa3G-Cnvtlm3/view)
 
 ## 4. Contributors
 - **Kleanthis Karamvasis**: author and maintainer.
@@ -96,6 +96,10 @@ For the NISAR (L-band) work, please also cite:
 <a href="https://moistx.com/"><img src="figures/moistx_logo.png" width="180" alt="moistX"></a>
 
 The development of InSAR4SM is supported by [moistX](https://moistx.com/).
+
+<img src="figures/ntua_rslab_logo.jpg" width="260" alt="Remote Sensing Laboratory, National Technical University of Athens">
+
+The NISAR closure-phase work (Katsamas, Karamvasis & Karathanassi, 2026, see [Documentation and citation](#3-documentation-and-citation)) was carried out at the Remote Sensing Laboratory of the National Technical University of Athens (NTUA-RSLAB), in the framework of the [EO-PERSIST](https://eo-persist.eu/) project. EO-PERSIST has received funding from the European Union's Horizon 2020 research and innovation programme under grant agreement No. 101086386.
 
 ## 6. Contact us
 Feel free to open an issue, comment or pull request. We would like to listen to your thoughts and your recommendations. Any help is very welcome!
